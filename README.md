@@ -79,7 +79,7 @@ This release removes **ALL limitations** from the free version:
 ## 📋 System Requirements
 
 - **iOS Version**: iOS 8.0 or later
-- **Device**: iPad (all models supported)
+- **Device**: 64-bit iPhone/iPad (the current build is **arm64-only** - it will not install on iPad 2, iPad mini 1st gen, iPhone 4s/5/5c, or iPod touch 5th gen; a universal armv7+arm64 build is being prepared - see issues #2 and #5)
 - **Computer OS**: macOS, Windows, Linux
 - **Connection**: USB or WiFi
 

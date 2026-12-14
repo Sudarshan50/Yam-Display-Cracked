@@ -4,9 +4,10 @@ This guide provides detailed instructions for installing the Yam Display IPA fil
 
 ## Table of Contents
 - [Prerequisites](#prerequisites)
-- [Method 1: AltStore (Recommended)](#method-1-altstore-recommended)
+- [Method 1: AltStore (Recommended for iOS 14+)](#method-1-altstore-recommended-for-ios-14)
 - [Method 2: Sideloadly](#method-2-sideloadly)
 - [Method 3: Jailbroken Devices](#method-3-jailbroken-devices)
+- [32-bit Devices (iOS 9.3.5 and earlier)](#32-bit-devices-ios-935-and-earlier)
 - [Method 4: Cydia Impactor (Legacy)](#method-4-cydia-impactor-legacy)
 - [Post-Installation Setup](#post-installation-setup)
 - [Troubleshooting](#troubleshooting)
@@ -17,6 +18,7 @@ This guide provides detailed instructions for installing the Yam Display IPA fil
 
 Before you begin, ensure you have:
 - ✅ An iOS device (iPhone or iPad) running iOS 9.0 or later
+- ⚠️ **A 64-bit device** - the current `YamDisplay_Cracked.ipa` build contains an arm64 slice only. It will not install on 32-bit hardware (iPad 2, iPad mini 1st gen, iPhone 4s/5/5c, iPod touch 5th gen). A universal build with an armv7 slice is being prepared - see [32-bit Devices](#32-bit-devices-ios-935-and-earlier).
 - ✅ A computer (Windows, macOS, or Linux)
 - ✅ The `YamDisplay_Cracked.ipa` file downloaded
 - ✅ A valid Apple ID (for non-jailbroken methods)
@@ -25,9 +27,9 @@ Before you begin, ensure you have:
 
 ---
 
-## Method 1: AltStore (Recommended)
+## Method 1: AltStore (Recommended for iOS 14+)
 
-AltStore is the easiest method for non-jailbroken devices and doesn't require a paid Apple Developer account.
+AltStore is the easiest method for non-jailbroken devices and doesn't require a paid Apple Developer account. **AltStore requires iOS 14 or later** - on older systems use [Sideloadly](#method-2-sideloadly) instead, which supports iOS 7 and up.
 
 ### Step 1: Install AltStore on Your Computer
 
@@ -146,6 +148,19 @@ If your device is jailbroken, installation is much simpler.
 4. **Launch the app**:
    - No need to trust certificates on jailbroken devices
    - App icon should appear on home screen immediately
+
+---
+
+## 32-bit Devices (iOS 9.3.5 and earlier)
+
+iPad 2, iPad mini (1st gen), iPhone 4s/5/5c and iPod touch (5th gen) are 32-bit (armv7/armv7s) and cannot run the current arm64-only build. A universal release (armv7 + arm64 in one IPA) is being prepared; track issues #2 and #5 on GitHub.
+
+Once the universal build is available, the working install paths on these devices are:
+
+1. **Sideloadly (no jailbreak)** - supports iOS 7 and later. Connect the device, drag the IPA in, sign with a free Apple ID. Apps expire after 7 days and must be re-signed from the computer.
+2. **Jailbreak + AppSync Unified** - jailbreak iOS 9.3.5 with Phœnix or kok3shi9, install AppSync Unified from Karen's Repo (cydia.akemi.ai), then install the IPA directly with Filza. No re-signing, no expiration.
+
+AltStore is **not** an option on these devices (it requires iOS 14+).
 
 ---
 
